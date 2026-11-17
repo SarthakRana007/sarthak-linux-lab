@@ -1,0 +1,9 @@
+[Unit] 
+Description=Lab 6 test A
+
+[Service]
+Type=oneshot 
+ExecStart=/usr/local/bina/time.sh
+
+[Install] 
+WantedBy=multi-user.target 

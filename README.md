@@ -40,3 +40,12 @@ Server `Thakur`, accessed from `ubuntu-client`.
 | `ssh -p 2222 root@...` | Permission denied |
 | `ssh rana@192.168.56.10` (port 22) | Connection refused |
 | `sudo sshd -T` on the server | port 2222, passwordauthentication no, permitrootlogin no |
+
+## Lab 6: systemd troubleshooting
+
+`lab6/` holds three systemd units (`lab6-a`, `lab6-b`, `lab6-c`) and a helper script.
+Each unit fails to start for a different reason. They're sealed until Gate 1,
+where I'll diagnose and fix all three cold, with man pages only.
+
+Built from a working oneshot service that runs `scripts/time.sh`.
+Notes on unit dependencies: `notes/systemd-dependencies.md`.

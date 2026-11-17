@@ -1,0 +1,11 @@
+[Unit] 
+Description=Lab 6 test B
+Requires=activation.service
+After=activation.service
+
+[Service]
+Type=oneshot 
+ExecStart=/usr/local/bin/time.sh
+
+[Install] 
+WantedBy=multi-user.target 

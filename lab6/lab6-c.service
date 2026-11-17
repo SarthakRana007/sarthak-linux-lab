@@ -1,0 +1,10 @@
+[Unit] 
+Description=Lab 6 test c
+
+[Service]
+Type=oneshot 
+ExecStart=/usr/local/bin/lab6-c.sh
+User=nobody 
+
+[Install] 
+WantedBy=multi-user.target 
